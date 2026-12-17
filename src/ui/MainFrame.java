@@ -1,5 +1,7 @@
 package ui;
 
+import application.SimShopListener;
+import application.SimShopView;
 import domain.SimSale;
 
 import javax.swing.*;

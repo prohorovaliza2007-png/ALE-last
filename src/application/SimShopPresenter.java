@@ -1,7 +1,5 @@
 package application;
 import domain.SimSale;
-import ui.SimShopListener;
-import ui.SimShopView;
 
 import java.util.List;
 
